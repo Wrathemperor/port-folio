@@ -1,17 +1,257 @@
 <!doctype html>
-<html lang="en" class="dark scroll-smooth">
+<html lang="en" data-type="software" data-radius="soft" data-buttons="pill" data-motion="live">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Anvay Khandagale — Systems & Compiler Engineer</title>
-    <meta name="description" content="Portfolio of Anvay Khandagale. Computer Science undergraduate specializing in C/C++ systems programming, compiler frontends, AST parsing, and computer architecture." />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300..800;1,300..800&family=Kanit:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07080c" />
+    <meta name="page-type" content="software" />
+    <meta name="site-kind" content="software" />
+    <meta name="description" content="Anvay Khandagale builds Python services, AI workflows, and developer tools. VIT-AP computer science, graduating in 2027." />
+    <meta property="og:title" content="Anvay Khandagale – AI & Backend Developer" />
+    <meta property="og:description" content="Selected backend, AI, and developer-tool work by Anvay Khandagale." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/portrait.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Anvay Khandagale – AI &amp; Backend Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      document.documentElement.classList.add('m-enter');
+      setTimeout(() => document.documentElement.classList.add('m-enter-done'), 700);
+    </script>
   </head>
-  <body class="bg-[#0C0C0C] text-white selection:bg-[#BBCCD7] selection:text-[#0C0C0C] overflow-x-clip font-kanit">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <span class="scroll-progress" aria-hidden="true"></span>
+      <a class="wordmark" href="#top" aria-label="Anvay, back to top">anvay<span class="blue-dot"></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="resume-link" href="/resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" data-enter aria-labelledby="hero-title">
+        <div class="hero-ring" aria-hidden="true"><canvas id="ring-canvas"></canvas></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-greeting">Hi, I’m Anvay</p>
+          <h1 id="hero-title">
+            <span class="title-line"><span>Python &amp; AI</span></span>
+            <span class="title-line"><span>Backend Developer</span></span>
+          </h1>
+          <p class="hero-lead">I build backend services, AI workflows, and tools for developers.</p>
+          <a class="work-button" href="#work"><span class="button-arrow" aria-hidden="true">↘</span><span>See my work</span></a>
+        </div>
+        <img class="hero-portrait" src="/assets/portrait.webp" alt="Anvay Khandagale wearing a blue blazer" fetchpriority="high" />
+        <aside class="hero-signoff">
+          <p>Software that returns <strong>sub-10ms feedback</strong>.<br /><strong>500+ passing QA runs.</strong></p>
+          <span class="signature" aria-label="Signed, Anvay">Anvay</span>
+        </aside>
+        <a class="scroll-cue" href="#why" aria-label="Scroll to the next section"><span></span>Scroll to explore</a>
+      </section>
+
+      <section class="page-section section-blue" id="why" data-story aria-labelledby="why-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap why-layout">
+          <div class="section-kicker"><span></span>WHY I BUILD</div>
+          <div class="why-copy">
+            <h2 id="why-title">Useful software starts with a <em>clear signal.</em></h2>
+            <p>CLI-a is a TypeScript and WebSocket proxy for AI coding CLI users. It returns real-time feedback in under 10ms, with more than 500 passing QA runs.</p>
+          </div>
+          <div class="why-proof" aria-label="CLI-a project results">
+            <div class="proof-item"><strong>&lt;10<span>ms</span></strong><span>round-trip latency</span></div>
+            <div class="proof-item"><strong>500<span>+</span></strong><span>passing QA runs</span></div>
+          </div>
+          <div class="why-mark" aria-hidden="true">CLI-a <span>↗</span></div>
+        </div>
+      </section>
+
+      <section class="page-section section-light" id="about" data-story aria-labelledby="about-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap about-layout">
+          <div class="section-kicker"><span></span>ABOUT</div>
+          <div class="about-heading">
+            <h2 id="about-title">Computer science,<br /><em>put to work.</em></h2>
+            <p>Computer Science and Engineering at Vellore Institute of Technology, AP. CGPA: 9.01 / 10.0.</p>
+          </div>
+          <div class="education-block">
+            <div class="education-row">
+              <span class="mono-label">2023–2027</span>
+              <div><h3>B.Tech, Computer Science and Engineering</h3><p>Vellore Institute of Technology (VIT-AP)</p></div>
+              <span class="education-score">9.01 / 10.0</span>
+            </div>
+            <div class="education-row">
+              <span class="mono-label">2021–2023</span>
+              <div><h3>Higher Secondary Certificate</h3><p>Dr. Kalmadi Shamarao Junior College, Pune</p></div>
+              <span class="education-score">78.5%</span>
+            </div>
+          </div>
+          <div class="about-side-note">Based in India<br />Open to relocate to Bengaluru</div>
+        </div>
+      </section>
+
+      <section class="page-section section-ink" id="work" data-story aria-labelledby="work-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap work-layout">
+          <div class="section-kicker"><span></span>WORK</div>
+          <h2 id="work-title">Building across <em>the stack.</em></h2>
+          <div class="experience-list">
+            <article class="experience-row">
+              <div class="experience-date">NOV 2025–JAN 2026</div>
+              <div class="experience-main">
+                <h3>Python &amp; AI Backend Developer</h3>
+                <p>Student Dropout Prediction · Designed, tested, and Dockerized a Flask REST API for ML inference across 4,424 records.</p>
+              </div>
+              <div class="experience-result"><strong>83.6%</strong><span>accuracy</span></div>
+              <img src="/assets/dropout-light.webp" alt="Student Dropout Predictor data upload interface" loading="lazy" />
+            </article>
+            <article class="experience-row">
+              <div class="experience-date">AUG 2025–MAR 2026</div>
+              <div class="experience-main">
+                <h3>Cloud &amp; GenAI Infrastructure Mentee</h3>
+                <p>AWS Academy Cloud Architecting and Foundations · Deployed Linux cloud services and configured GenAI workflows.</p>
+              </div>
+              <div class="experience-result"><strong>AWS</strong><span>Academy + IBM</span></div>
+              <div class="cloud-skills" aria-label="AWS services: EC2, S3, RDS, Lambda, IAM, CloudWatch"><span>EC2</span><span>S3</span><span>RDS</span><span>Lambda</span><span>IAM</span><span>CloudWatch</span></div>
+            </article>
+          </div>
+          <a class="text-link" href="#projects">See selected projects <span aria-hidden="true">↘</span></a>
+        </div>
+      </section>
+
+      <section class="page-section section-ink projects-section" id="projects" data-story aria-labelledby="projects-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap projects-wrap">
+          <div class="section-kicker"><span></span>CORE PROJECTS</div>
+          <h2 id="projects-title">Selected <em>work.</em></h2>
+          <div class="project-grid">
+            <article class="project-card project-card-wide">
+              <div class="project-visual visual-codex" aria-hidden="true"><div class="graph-node"></div><div class="graph-link"></div><div class="graph-node"></div><div class="graph-link"></div><div class="graph-node"></div><div class="graph-node"></div><span>50,000 LOC / &lt;120ms</span></div>
+              <div class="project-meta"><div><h3>CodeX-RAY</h3><p>Python FastAPI backend &amp; static analysis service</p></div></div>
+              <p class="project-detail">JSON graph payloads and a React UI. 60 FPS rendering across 1,500+ nodes.</p>
+              <div class="project-tags">Python · FastAPI · TypeScript · React 18 · D3.js</div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-superdesign" aria-hidden="true"><div class="workflow-step">PROMPT</div><span>→</span><div class="workflow-step">VALIDATE</div><span>→</span><div class="workflow-step">CACHE</div></div>
+              <div class="project-meta"><div><h3>Superdesign</h3><p>Python AI workflow engine</p></div></div>
+              <p class="project-detail">OpenAPI specs, Pydantic validation, SQLite, and RBAC.</p>
+              <div class="project-tags">Python · OpenAPI · Pydantic · SQLite</div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-asha"><img src="/assets/asha-copilot.webp" alt="ASHA ANC Home-Visit Copilot live antenatal register and voice composer" loading="lazy" /><span class="visual-corner">63 TESTS</span></div>
+              <div class="project-meta"><div><h3>ASHA ANC Home-Visit Copilot</h3><p>AI decision workflow &amp; pytest suite</p></div></div>
+              <p class="project-detail">Deterministic guardrails and integration tests across 20 synthetic multilingual scenarios.</p>
+              <div class="project-tags">Python · pytest · AI guardrails · Audio</div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-kinetic"><img src="/assets/kinetic-armor.webp" alt="Kinetic Armor interface showing asset protection" loading="lazy" /><span class="visual-corner">CLOUD RUN</span></div>
+              <div class="project-meta"><div><h3>Kinetic Armor</h3><p>Dockerized Flask &amp; Cloud Run</p></div></div>
+              <p class="project-detail">Concurrent query reads under 50ms with a Python Flask REST backend.</p>
+              <div class="project-tags">Docker · Flask · GCP · Firestore</div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-clia" aria-hidden="true"><span class="clia-pulse"></span><span>CLI</span><span class="clia-arrow">↔</span><span>AGENT</span><span class="clia-caption">WebSocket · real-time feedback</span></div>
+              <div class="project-meta"><div><h3>CLI-a (AgentPet)</h3><p>AI coding CLI proxy &amp; automated QA</p></div></div>
+              <p class="project-detail">TypeScript and Node.js proxy built around WebSockets and OS IPC.</p>
+              <div class="project-tags">TypeScript · Node.js · React.js · WebSockets</div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-traffic" aria-hidden="true"><span class="traffic-line"></span><span class="traffic-line"></span><span class="traffic-line"></span><span class="traffic-readout">99.8% delivery</span></div>
+              <div class="project-meta"><div><h3>IntelliTraffic</h3><p>Data pipeline &amp; PostgreSQL indexing</p></div></div>
+              <p class="project-detail">Retry logic and indexed storage for 10,000+ records; SQL queries 42% faster.</p>
+              <div class="project-tags">Python · C++ · PostgreSQL · Backoff retries</div>
+            </article>
+            <article class="project-card project-card-last">
+              <div class="project-visual visual-turf" aria-hidden="true"><div class="turf-cell">08:00</div><div class="turf-cell">09:00</div><div class="turf-cell">10:00</div><div class="turf-cell turf-active">11:00</div><div class="turf-cell">12:00</div><div class="turf-cell">13:00</div></div>
+              <div class="project-meta"><div><h3>Turf Management System</h3><p>Node.js REST API &amp; MongoDB</p></div></div>
+              <p class="project-detail">JWT-authenticated booking endpoints with conflict checks.</p>
+              <div class="project-tags">Node.js · Express · MongoDB · React · JWT</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section section-light skills-section" id="skills" data-story aria-labelledby="skills-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap skills-wrap">
+          <div class="section-kicker"><span></span>SKILLS</div>
+          <div class="skills-heading"><h2 id="skills-title">Tools I <em>work with.</em></h2><p>Languages, frameworks, infrastructure, and the practices behind each build.</p></div>
+          <div class="skills-content">
+            <div class="skill-group"><span class="mono-label">BACKEND &amp; LANGUAGES</span><div class="skill-list"><span>Python</span><span>FastAPI</span><span>Flask</span><span>TypeScript</span><span>Node.js</span><span>C++</span><span>Java</span></div></div>
+            <div class="skill-group"><span class="mono-label">DATA &amp; INFRASTRUCTURE</span><div class="skill-list"><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>MongoDB</span><span>Docker</span><span>AWS</span><span>GCP Cloud Run</span><span>Linux CLI</span></div></div>
+            <div class="skill-group"><span class="mono-label">AI &amp; DELIVERY</span><div class="skill-list"><span>AI/ML</span><span>IBM watsonx</span><span>TensorFlow / Keras</span><span>scikit-learn</span><span>pytest</span><span>REST APIs</span><span>Git &amp; GitHub</span><span>YAML</span></div></div>
+            <div class="skill-side-visual" aria-hidden="true"><div class="skill-orbit orbit-one"></div><div class="skill-orbit orbit-two"></div><div class="skill-orbit orbit-three"></div><span>build<br />→ test<br />→ ship</span></div>
+          </div>
+          <div class="skills-footnote">Data structures &amp; algorithms · 128+ LeetCode problems</div>
+        </div>
+      </section>
+
+      <section class="page-section section-blue journey-section" id="journey" data-story aria-labelledby="journey-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap journey-wrap">
+          <div class="section-kicker"><span></span>JOURNEY</div>
+          <h2 id="journey-title">Learning by <em>shipping.</em></h2>
+          <div class="journey-line" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="journey-cards">
+            <article><span class="journey-date">2021–2023</span><h3>Higher Secondary Certificate</h3><p>Dr. Kalmadi Shamarao Junior College, Pune</p><strong>78.5%</strong></article>
+            <article><span class="journey-date">2023–2027</span><h3>B.Tech in Computer Science and Engineering</h3><p>Vellore Institute of Technology (VIT-AP)</p><strong>CGPA 9.01 / 10.0</strong></article>
+            <article><span class="journey-date">2025–2026</span><h3>Backend, cloud &amp; GenAI projects</h3><p>Hackathon: Student Dropout Prediction · AWS Academy · IBM watsonx</p><strong>India · Open to relocate to Bengaluru</strong></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="page-section section-ink recognition-section" id="recognition" data-story aria-labelledby="recognition-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap recognition-wrap">
+          <div class="section-kicker"><span></span>RECOGNITION</div>
+          <h2 id="recognition-title">Credentials with <em>proof.</em></h2>
+          <div class="recognition-list">
+            <article class="recognition-item">
+              <div class="credential-mark" aria-hidden="true">AWS</div>
+              <div><h3>AWS Certified Solutions Architect – Associate</h3><p>SAA-C03 · AWS Academy Graduate: Cloud Architecting and Cloud Foundations</p></div>
+              <span class="credential-type">CLOUD</span>
+            </article>
+            <article class="recognition-item">
+              <div class="credential-mark IBM" aria-hidden="true">IBM</div>
+              <div><h3>IBM watsonx Gen AI</h3><p>GenAI certification</p></div>
+              <span class="credential-type">GENERATIVE AI</span>
+            </article>
+            <article class="recognition-item">
+              <div class="credential-mark LC" aria-hidden="true">LC</div>
+              <div><h3>LeetCode, HackerRank &amp; SQL</h3><p>128+ DSA problems · SQL (Basic) · 3-Star Python and SQL badges</p></div>
+              <span class="credential-type">PRACTICE</span>
+            </article>
+          </div>
+          <div class="recognition-note">LeetCode activity listed on resume: 252+ submissions · 50 Days Badge 2026</div>
+        </div>
+      </section>
+
+      <section class="page-section section-ink contact-section" id="contact" data-story aria-labelledby="contact-title">
+        <svg class="section-curve" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><path d="M0 240 C300 240 350 0 720 0 C1090 0 1140 240 1440 240 L1440 240 L0 240Z" /></svg>
+        <div class="section-wrap contact-wrap">
+          <div class="section-kicker"><span></span>CONTACT</div>
+          <div class="contact-main">
+            <h2 id="contact-title">Let’s build<br /><em>something useful.</em></h2>
+            <a class="email-link" href="mailto:anvay220305@gmail.com">anvay220305@gmail.com <span aria-hidden="true">↗</span></a>
+            <div class="contact-socials">
+              <a href="https://github.com/Wrathemperor" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a href="https://linkedin.com/in/anvay-khandagale-17a816292" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a href="/resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <footer class="site-footer"><a class="wordmark" href="#top">anvay<span class="blue-dot"></span></a><span>Computer Science &amp; Engineering · VIT-AP</span><span>© 2026 Anvay Khandagale</span></footer>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
